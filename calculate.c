@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include "calc.h"
-int* calculate_arr(char** elements, int n_elements)
+int* calculate_arr(char** elements, int n_elements) \\Принимает на вход массив строк из чисел и операций и их кол-во
 {
     if (n_elements % 3 != 0)
     {
@@ -49,7 +49,7 @@ int* calculate_arr(char** elements, int n_elements)
         }
         res_arr[i] = result; 
     }
-    return res_arr;
+    return res_arr;\\Возвращает результат каждой арифм операции(надо сделать преобразование в символы по аски
 }
     
 
