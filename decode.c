@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <string.h> 
 #include "decode.h"
-char* decode(int* res_arr, n_elements, int k) \\ преобразовывает результат calculate в строку, учитывая флаг
+char* decode(int* res_arr, int n_elements, int k) \\ преобразовывает результат calculate в строку, учитывая флаг
 {
     char* res_str = (char*)malloc((n_elements + 1)*sizeof(char));
     if (!res_str)
